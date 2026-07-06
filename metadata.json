@@ -1,0 +1,6 @@
+{
+  "name": "Not-IT",
+  "description": "A minimalistic light cream and orange real-time collaborative notepad for teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
